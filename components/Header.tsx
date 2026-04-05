@@ -104,7 +104,7 @@ export default function Header() {
                   Rosalind's Tuition
                 </span>
                 <span className="text-xs text-gray-500 font-medium hidden sm:block">
-                  North West London
+                  North West London Private Tutor
                 </span>
               </div>
             </Link>

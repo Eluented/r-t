@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     'Specialist one-to-one Maths tutoring for KS1-3 in Edgware, Barnet, Finchley, Mill Hill, Stanmore, Watford and nearby Hertfordshire areas, including dyscalculia support, maths anxiety support, SATs and entrance exam preparation.',
   alternates: {
-    canonical: '/maths',
+    canonical: 'https://rosalindstuition.com/maths',
   },
   openGraph: {
     title: "Maths Tutor in Edgware, Barnet & Finchley | Rosalind's Tuition",

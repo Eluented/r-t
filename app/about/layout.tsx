@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Learn about Rosalind's 30+ years of teaching experience, SEN specialism, and personalised tutoring approach for families in Edgware, Barnet, Finchley, Hertfordshire and surrounding North West London areas.",
   alternates: {
-    canonical: '/about',
+    canonical: 'https://rosalindstuition.com/about',
   },
   openGraph: {
     title: "About Rosalind | Private Tutor in Edgware & North West London",

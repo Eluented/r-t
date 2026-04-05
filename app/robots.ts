@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next'
  
 export default function robots(): MetadataRoute.Robots {
   const baseUrl = 'https://rosalindstuition.com'
+  const host = 'rosalindstuition.com'
   
   return {
     rules: [
@@ -11,7 +12,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/', '/api/*'],
       },
     ],
-    host: baseUrl,
+    host,
     sitemap: `${baseUrl}/sitemap.xml`,
   }
 }

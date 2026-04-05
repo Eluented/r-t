@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     'Parent advocacy support for EHCPs, SEND tribunal preparation, school communication and SEN rights guidance for families in Edgware, Barnet, Finchley, Harrow, Watford and surrounding North West London and Hertfordshire areas.',
   alternates: {
-    canonical: '/advocacy',
+    canonical: 'https://rosalindstuition.com/advocacy',
   },
   openGraph: {
     title: "SEN Advocacy in North West London & Hertfordshire | Rosalind's Tuition",

@@ -63,6 +63,7 @@ export default function StructuredData({ type = 'home' }: StructuredDataProps) {
     '@context': 'https://schema.org',
     '@type': 'EducationalOrganization',
     name: "Rosalind's Tuition",
+    alternateName: ['Rosalind Tutor', 'Rosalind Tutoring'],
     description: '30+ years of experience in Maths & English tutoring. Specialist support for SEN, dyslexia, dyscalculia, and EAL learners.',
     url: baseUrl,
     logo: `${baseUrl}/logo.png`,
@@ -87,6 +88,11 @@ export default function StructuredData({ type = 'home' }: StructuredDataProps) {
     publisher: {
       '@id': `${baseUrl}/#localbusiness`,
     },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: `${baseUrl}/contact?query={search_term_string}`,
+      'query-input': 'required name=search_term_string',
+    },
   };
 
   const siteNavigationSchema = {
@@ -106,6 +112,7 @@ export default function StructuredData({ type = 'home' }: StructuredDataProps) {
     '@type': 'LocalBusiness',
     '@id': `${baseUrl}/#localbusiness`,
     name: "Rosalind's Tuition",
+    alternateName: ['Rosalind Tutor', 'Rosalind Tutoring'],
     image: `${baseUrl}/rosalind_portrait1.webp`,
     description: 'Professional one-to-one Maths and English tutoring in North West London with 30+ years of experience.',
     address: {

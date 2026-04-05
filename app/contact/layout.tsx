@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Book a free consultation for Maths, English, SEN and exam tutoring in Edgware, Barnet, Finchley, Mill Hill, Hampstead, Watford, Radlett and surrounding North West London and Hertfordshire areas.",
   alternates: {
-    canonical: '/contact',
+    canonical: 'https://rosalindstuition.com/contact',
   },
   openGraph: {
     title: "Contact a Tutor in Edgware, Barnet & Finchley | Rosalind's Tuition",

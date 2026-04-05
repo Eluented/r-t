@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     'One-to-one English tutoring for KS1-3 in Edgware, Barnet, Finchley, Hampstead, Mill Hill and nearby Hertfordshire areas, including reading, writing, phonics, grammar, SATs and entrance exam preparation with specialist SEN support.',
   alternates: {
-    canonical: '/english',
+    canonical: 'https://rosalindstuition.com/english',
   },
   openGraph: {
     title: "English Tutor in Edgware, Barnet & Finchley | Rosalind's Tuition",
