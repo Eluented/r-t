@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import SocialLinks from './SocialLinks';
 
 export default function Footer() {
   const quickLinks = [
@@ -33,6 +34,11 @@ export default function Footer() {
                 Bridging the gaps in your child's learning with specialist SEN support and academic boosters.
               </p>
               <p className="text-sm font-semibold text-gray-200">Rosalind Reindorp</p>
+
+              <div className="flex flex-col items-center gap-3 pt-1 sm:flex-row md:items-center">
+                <span className="text-xs font-semibold uppercase tracking-wider text-gray-400">Follow along</span>
+                <SocialLinks tone="dark" size="sm" />
+              </div>
             </div>
 
             <div className="w-full md:w-auto flex flex-col sm:flex-row gap-3">

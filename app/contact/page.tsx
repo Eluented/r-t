@@ -3,6 +3,7 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState, ChangeEvent, FormEvent } from 'react';
 import StructuredData from '@/components/StructuredData';
+import SocialLinks from '@/components/SocialLinks';
 
 interface FormData {
   name: string;
@@ -423,6 +424,18 @@ export default function ContactPage() {
                     <p className="text-sm text-gray-600 mt-1">Online & in-person tutoring available</p>
                   </div>
                 </div>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0, x: -30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.25 }}
+                className="bg-white rounded-2xl p-6 shadow-lg border-l-4 border-indigo-500"
+              >
+                <h3 className="text-lg font-bold text-gray-900 mb-2">Connect with Me</h3>
+                <p className="text-sm text-gray-600 mb-4">Follow for tips, updates and reviews.</p>
+                <SocialLinks tone="light" />
               </motion.div>
 
               <motion.div
