@@ -102,7 +102,7 @@ export default function EnglishPage() {
                   alt="Rosalind teaching English to a student"
                   width={800}
                   height={500}
-                  className="w-full h-[500px] object-cover"
+                  className="w-full h-80 sm:h-[420px] lg:h-[500px] object-cover"
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-emerald-900/40 via-transparent to-transparent" />
@@ -151,7 +151,7 @@ export default function EnglishPage() {
             </h2>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 tablet-balance gap-6 lg:gap-8">
             {[
               {
                 icon: '🎯',
@@ -334,7 +334,7 @@ export default function EnglishPage() {
             <p className="section-lead text-gray-600">My approach ensures every child makes genuine progress</p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 tablet-balance gap-6 lg:gap-8">
             {[
               {
                 icon: '🔍',
@@ -394,7 +394,7 @@ export default function EnglishPage() {
             </h2>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 tablet-balance gap-6 lg:gap-8">
             {[
               {
                 icon: '📚',

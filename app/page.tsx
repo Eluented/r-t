@@ -70,7 +70,7 @@ export default function Home() {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Main Hero Content */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center py-0 md:py-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center py-0 md:py-10">
             {/* Left side - Text Content */}
             <motion.div
               initial={{ opacity: 0, x: -50 }}
@@ -104,12 +104,12 @@ export default function Home() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.8 }}
               >
-                Hello, I’m Rosalind, a private tutor in Edgware. I offer personalised one-to-one tutoring across Edgware, Barnet, Finchley, Mill Hill, Hampstead, Watford, Radlett and surrounding North West London and Hertfordshire areas, teaching Maths, English, Primary Science, History, Geography, and Cookery for KS1–KS3. With 30+ years of experience, I help children build confidence, close learning gaps, and prepare for entrance exams.
+                Hello, I’m Rosalind, a private tutor in Edgware. I offer personalised one-to-one tutoring across Edgware, Barnet, Finchley, Mill Hill, Hampstead, Watford, Radlett and surrounding North West London and Hertfordshire areas. Teaching Maths, English, Primary Science, History, Geography, and Cookery for KS1–KS3. With 30+ years of experience, I help children build confidence, close learning gaps, and prepare for entrance exams.
               </motion.p>
 
               {/* Desktop Text */}
               <motion.p
-                className="hidden md:block text-xl text-gray-700 mb-4 leading-relaxed font-light"
+                className="hidden md:block text-lg xl:text-xl text-gray-700 mb-4 leading-relaxed font-light"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.8 }}
@@ -125,18 +125,18 @@ export default function Home() {
                 transition={{ delay: 0.4, duration: 0.8 }}
               >
                 <div className="text-center">
-                  <p className="text-3xl font-bold text-emerald-600">30+</p>
+                  <p className="text-2xl sm:text-3xl lg:text-2xl xl:text-3xl font-bold text-emerald-600">30+</p>
                   <p className="text-sm text-gray-600">Years Teaching</p>
                 </div>
                 <div className="text-center">
-                  <p className="text-3xl font-bold text-blue-700">
+                  <p className="text-2xl sm:text-3xl lg:text-2xl xl:text-3xl font-bold text-blue-700 whitespace-nowrap">
                     <span className="md:hidden">BA</span>
                     <span className="hidden md:inline">BA (Hons)</span>
                   </p>
                   <p className="text-sm text-gray-600">SEN Qualified</p>
                 </div>
                 <div className="text-center">
-                  <p className="text-3xl font-bold text-amber-600">KS 1-3</p>
+                  <p className="text-2xl sm:text-3xl lg:text-2xl xl:text-3xl font-bold text-amber-600 whitespace-nowrap">KS 1-3</p>
                   <p className="text-sm text-gray-600">Key Stages</p>
                 </div>
               </motion.div>
@@ -178,7 +178,7 @@ export default function Home() {
               whileHover={{ y: -10 }}
               className="relative"
             >
-              <div className="relative overflow-hidden rounded-3xl shadow-2xl h-96 md:h-full md:min-h-[520px]">
+              <div className="relative overflow-hidden rounded-3xl shadow-2xl h-96 sm:h-[480px] md:h-[560px] lg:h-full lg:min-h-[520px] max-w-2xl mx-auto lg:max-w-none">
                 {/* Image */}
                 <Image
                   src="/rosalind_portrait1.webp"
@@ -329,7 +329,7 @@ export default function Home() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.6 }}
-              className="relative rounded-3xl overflow-hidden shadow-2xl h-96 md:h-[500px]"
+              className="relative rounded-3xl overflow-hidden shadow-2xl h-80 sm:h-96 lg:h-[500px]"
             >
               <Image
                 src={carouselImages[currentSlide].src}
@@ -449,7 +449,7 @@ export default function Home() {
           </motion.div>
 
           <motion.div
-            className="grid grid-cols-1 md:grid-cols-3 gap-8"
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 tablet-balance gap-6 lg:gap-8"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ staggerChildren: 0.2, delayChildren: 0.1 }}
@@ -719,7 +719,7 @@ export default function Home() {
               <p className="section-lead text-gray-600 max-w-2xl mx-auto">Flexible tutoring options to fit your family's needs</p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 tablet-balance gap-6 lg:gap-8">
             {[
               {
                 icon: '🏠',

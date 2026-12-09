@@ -343,7 +343,7 @@ export default function ContactPage() {
       {/* Contact Information & Form Section */}
       <section className="py-20 bg-gradient-to-b from-gray-50 to-white relative -mt-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10 xl:gap-12">
 
             {/* Contact Info Cards */}
             <div className="space-y-6">
@@ -767,10 +767,10 @@ export default function ContactPage() {
                   Face-to-Face Tuition - North West London
                 </h3>
                 <p className="text-gray-700 mb-6">I provide home tutoring from my Edgware base across the following areas, including popular locations such as Barnet, Finchley, Hampstead, Mill Hill, Stanmore, Borehamwood, Radlett, Bushey and Watford.</p>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
                   <div>
                     <p className="font-semibold text-gray-900 mb-2">Hertfordshire</p>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-2 gap-2">
                       {hertfordshireAreas.map((area) => (
                         <span
                           key={area}
@@ -783,7 +783,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <p className="font-semibold text-gray-900 mb-2">North London</p>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-2 gap-2">
                       {northLondonAreas.map((area) => (
                         <span
                           key={area}
@@ -797,7 +797,7 @@ export default function ContactPage() {
                   <div>
                     <p className="font-semibold text-gray-900 mb-2">North West London</p>
                     <p className="text-xs text-gray-500 mb-3">Popular areas shown first, with full list available.</p>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-2 gap-2">
                       {(showAllNwAreas ? northWestLondonAreas : northWestLondonAreas.slice(0, 12)).map((area) => (
                         <span
                           key={area}

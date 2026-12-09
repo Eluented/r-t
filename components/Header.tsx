@@ -10,12 +10,12 @@ export default function Header() {
   const pathname = usePathname();
 
   const navItems = [
-    { href: '/', label: 'Home' },
-    { href: '/english', label: 'English Tutoring' },
-    { href: '/maths', label: 'Maths Tutoring' },
-    { href: '/advocacy', label: 'SEN Advocacy' },
-    { href: '/about', label: 'About Me' },
-    { href: '/contact', label: 'Contact' },
+    { href: '/', label: 'Home', short: 'Home' },
+    { href: '/english', label: 'English Tutoring', short: 'English' },
+    { href: '/maths', label: 'Maths Tutoring', short: 'Maths' },
+    { href: '/advocacy', label: 'SEN Advocacy', short: 'SEN Advocacy' },
+    { href: '/about', label: 'About Me', short: 'About' },
+    { href: '/contact', label: 'Contact', short: 'Contact' },
   ];
 
   const containerVariants = {
@@ -77,6 +77,24 @@ export default function Header() {
     setMobileMenuOpen(false);
   }, [pathname]);
 
+  // Close the menu when the viewport grows past the hamburger breakpoint
+  // (e.g. rotating an iPad from portrait to landscape) and on Escape.
+  useEffect(() => {
+    const mq = window.matchMedia('(min-width: 1024px)');
+    const onChange = (e: MediaQueryListEvent) => {
+      if (e.matches) setMobileMenuOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMobileMenuOpen(false);
+    };
+    mq.addEventListener('change', onChange);
+    window.addEventListener('keydown', onKey);
+    return () => {
+      mq.removeEventListener('change', onChange);
+      window.removeEventListener('keydown', onKey);
+    };
+  }, []);
+
   return (
     <motion.header 
       className="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-gray-100 shadow-sm"
@@ -85,25 +103,26 @@ export default function Header() {
       transition={{ duration: 0.5 }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-20">
+        <div className="flex justify-between items-center gap-4 h-16 sm:h-20">
           {/* Logo with hover animation */}
           <motion.div
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
+            className="min-w-0 shrink-0"
           >
             <Link href="/" className="flex items-center gap-3">
               <motion.div 
-                className="flex items-center justify-center w-12 h-12 bg-gradient-to-br from-emerald-600 via-emerald-500 to-blue-600 text-white rounded-xl shadow-lg"
+                className="flex shrink-0 items-center justify-center w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-emerald-600 via-emerald-500 to-blue-600 text-white rounded-xl shadow-lg"
                 whileHover={{ scale: 1.05 }}
                 transition={{ type: 'spring', stiffness: 400 }}
               >
-                <span className="text-2xl">📚</span>
+                <span className="text-xl sm:text-2xl">📚</span>
               </motion.div>
               <div className="flex flex-col">
-                <span className="text-xl font-bold bg-gradient-to-r from-emerald-600 to-blue-700 bg-clip-text text-transparent leading-tight">
+                <span className="text-lg sm:text-xl font-bold bg-gradient-to-r from-emerald-600 to-blue-700 bg-clip-text text-transparent leading-tight whitespace-nowrap">
                   Rosalind's Tuition
                 </span>
-                <span className="text-xs text-gray-500 font-medium hidden sm:block">
+                <span className="text-xs text-gray-500 font-medium hidden sm:block whitespace-nowrap">
                   North West London Private Tutor
                 </span>
               </div>
@@ -112,7 +131,7 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <motion.nav 
-            className="hidden md:flex items-center gap-1"
+            className="hidden lg:flex items-center gap-0.5 xl:gap-1"
             variants={containerVariants}
             initial="hidden"
             animate="visible"
@@ -125,14 +144,15 @@ export default function Header() {
                   return (
                 <Link 
                   href={item.href} 
-                  className={`px-4 py-2 rounded-lg transition-all relative group font-medium ${
+                  className={`px-3 xl:px-4 py-2 rounded-lg transition-all relative group font-medium text-[15px] xl:text-base whitespace-nowrap ${
                     isActive
                       ? 'text-emerald-700 bg-gradient-to-r from-emerald-50 to-blue-50 shadow-sm'
                       : 'text-gray-700 hover:text-emerald-600 hover:bg-emerald-50'
                   }`}
                   aria-current={isActive ? 'page' : undefined}
                 >
-                  {item.label}
+                  <span className="xl:hidden">{item.short}</span>
+                  <span className="hidden xl:inline">{item.label}</span>
                   {isActive && (
                     <motion.span
                       layoutId="desktop-nav-active"
@@ -147,10 +167,10 @@ export default function Header() {
           </motion.nav>
 
           {/* Call to Action Button & Mobile Menu */}
-          <div className="flex items-center gap-4">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-4">
             <motion.a
               href="tel:07908845498"
-              className="hidden lg:flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-blue-600 text-white px-5 py-2.5 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all"
+              className="hidden xl:flex items-center gap-2 whitespace-nowrap bg-gradient-to-r from-emerald-600 to-blue-600 text-white px-5 py-2.5 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
@@ -158,13 +178,24 @@ export default function Header() {
               <span>Call Now</span>
             </motion.a>
 
+            {/* Tablet quick-call button, shown alongside the hamburger */}
+            <a
+              href="tel:07908845498"
+              className="hidden sm:inline-flex lg:hidden items-center gap-2 whitespace-nowrap bg-gradient-to-r from-emerald-600 to-blue-600 text-white px-4 py-2 rounded-xl text-sm font-semibold shadow-md active:scale-95 transition-transform"
+            >
+              <span>📞</span>
+              <span>Call Now</span>
+            </a>
+
             {/* Mobile Menu Toggle */}
             <motion.button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden text-gray-700 p-2 -mr-2 rounded-lg hover:bg-gray-100 transition-colors"
+              className="lg:hidden text-gray-700 p-2.5 -mr-2 rounded-lg hover:bg-gray-100 transition-colors"
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
-              aria-label="Toggle mobile menu"
+              aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={mobileMenuOpen}
+              aria-controls="mobile-nav"
             >
               <svg
                 className={`w-6 h-6 transition-transform duration-300 ${mobileMenuOpen ? 'rotate-90' : ''}`}
@@ -196,13 +227,14 @@ export default function Header() {
         <AnimatePresence>
           {mobileMenuOpen && (
             <motion.nav 
-              className="md:hidden bg-gradient-to-b from-white via-white to-emerald-50/20 border-t border-gray-200"
+              id="mobile-nav"
+              className="lg:hidden overflow-hidden bg-gradient-to-b from-white via-white to-emerald-50/20 border-t border-gray-200"
               variants={mobileMenuVariants}
               initial="hidden"
               animate="visible"
               exit="exit"
             >
-              <div className="py-4 space-y-1 px-2">
+              <div className="py-4 px-2 grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-2 max-h-[calc(100dvh-5rem)] overflow-y-auto">
                 {navItems.map((item, index) => (
                   <motion.div
                     key={item.href}
@@ -246,11 +278,11 @@ export default function Header() {
                   animate="visible"
                   exit="exit"
                   transition={{ delay: navItems.length * 0.08 }}
-                  className="pt-2 border-t border-gray-200 mt-2"
+                  className="pt-2 border-t border-gray-200 mt-2 sm:col-span-2"
                 >
                   <a
                     href="tel:07908845498"
-                    className="block px-4 py-3 text-white font-semibold bg-gradient-to-r from-emerald-600 to-blue-600 rounded-lg hover:shadow-lg shadow-md transition-all"
+                    className="block text-center px-4 py-3 text-white font-semibold bg-gradient-to-r from-emerald-600 to-blue-600 rounded-lg hover:shadow-lg shadow-md transition-all"
                     onClick={() => setMobileMenuOpen(false)}
                   >
                     📞 Call 07908 845 498

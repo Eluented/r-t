@@ -119,14 +119,14 @@ export default function MathsPage() {
           <motion.div
             animate={{ rotate: 360 }}
             transition={{ duration: 20, repeat: Infinity, ease: 'linear' }}
-            className="absolute top-32 left-20 text-9xl"
+            className="hidden md:block absolute top-32 left-20 text-9xl"
           >
             ∑
           </motion.div>
           <motion.div
             animate={{ rotate: -360 }}
             transition={{ duration: 25, repeat: Infinity, ease: 'linear' }}
-            className="absolute bottom-32 right-20 text-9xl"
+            className="hidden md:block absolute bottom-32 right-20 text-9xl"
           >
             ∫
           </motion.div>
@@ -216,7 +216,7 @@ export default function MathsPage() {
                   alt="Rosalind teaching maths to a student"
                   width={800}
                   height={500}
-                  className="w-full h-[500px] object-cover"
+                  className="w-full h-80 sm:h-[420px] lg:h-[500px] object-cover"
                   priority
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-900/40 via-transparent to-transparent" />
@@ -241,7 +241,7 @@ export default function MathsPage() {
             <p className="section-lead text-gray-600">Moving from anxiety to understanding and self-belief</p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center mb-16">
             {/* Content */}
             <motion.div
               initial={{ opacity: 0, x: -30 }}
@@ -424,7 +424,7 @@ export default function MathsPage() {
             <p className="section-lead text-gray-600">Step-by-step guidance that produces real results, fast</p>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 tablet-balance gap-6 lg:gap-8">
             {[
               {
                 icon: '📐',
@@ -480,7 +480,7 @@ export default function MathsPage() {
             </h2>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* Image */}
             <motion.div
               initial={{ opacity: 0, x: -30 }}

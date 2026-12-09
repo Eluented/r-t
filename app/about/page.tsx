@@ -182,7 +182,7 @@ export default function AboutPage() {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.4, duration: 0.8 }}
-              className="relative h-[600px]"
+              className="relative h-[420px] sm:h-[520px] lg:h-[600px] w-full max-w-2xl mx-auto lg:max-w-none"
             >
               {/* Main large image */}
               <motion.div
@@ -310,7 +310,7 @@ export default function AboutPage() {
           </motion.div>
 
           {/* Bento Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {philosophyCards.map((card, idx) => (
               <motion.div
                 key={idx}
@@ -320,7 +320,11 @@ export default function AboutPage() {
                 transition={{ delay: idx * 0.05 }}
                 whileHover={{ y: -10, scale: 1.02 }}
                 className={`${
-                  idx === 0 ? 'md:col-span-2 md:row-span-2' : ''
+                  idx === 0
+                    ? 'md:col-span-2 lg:row-span-2'
+                    : idx === philosophyCards.length - 1
+                      ? 'md:col-span-2 lg:col-span-1'
+                      : ''
                 } bg-gradient-to-br ${card.color} rounded-3xl p-8 relative overflow-hidden group cursor-pointer`}
               >
                 {/* Background pattern */}
@@ -369,13 +373,13 @@ export default function AboutPage() {
       {/* Personal Story - Split Reveal */}
       <section className="py-32 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             {/* Left - Image with reveal animation */}
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="relative h-[600px] rounded-3xl overflow-hidden"
+              className="relative h-96 sm:h-[480px] lg:h-[600px] rounded-3xl overflow-hidden"
             >
               <Image
                 src="/rosalind_portrait3.webp"
