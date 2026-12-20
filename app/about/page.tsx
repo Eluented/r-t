@@ -201,17 +201,13 @@ export default function AboutPage() {
 
 
 
-              {/* Floating badge - bottom right */}
-              <motion.div
-                animate={{ y: [0, 15, 0] }}
-                transition={{ duration: 3, repeat: Infinity }}
-                className="absolute bottom-0 right-8 bg-white rounded-2xl p-6 shadow-2xl"
-              >
+              {/* Qualification badge - bottom right */}
+              <div className="absolute bottom-0 right-8 bg-white rounded-2xl p-6 shadow-2xl">
                 <div className="text-4xl font-bold text-transparent bg-gradient-to-r from-emerald-600 to-blue-600 bg-clip-text mb-1">
                   BA (Hons)
                 </div>
                 <p className="text-sm text-gray-600 font-semibold">SEN Education</p>
-              </motion.div>
+              </div>
             </motion.div>
           </div>
         </div>
