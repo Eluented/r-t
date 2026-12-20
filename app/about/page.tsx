@@ -121,7 +121,7 @@ export default function AboutPage() {
                 transition={{ delay: 0.4 }}
                 className="hero-lead text-gray-300 mb-8"
               >
-                Where 30 years of educational expertise meets a deep understanding of neurodiverse learners. As an SEN specialist and Edgware tutor, I support families across Barnet, Finchley, Hampstead, Mill Hill, Stanmore, Borehamwood, Radlett, Watford and surrounding North West London and Hertfordshire areas. Many local families search for me as Rosalind Tutor. This is more than a job, it's a calling.
+                Where 30 years of educational expertise meets a deep understanding of neurodiverse learners. As an SEN specialist and exam tutor, I support families across Edgware, Barnet, Finchley, Hampstead, Mill Hill, Stanmore, Borehamwood, Radlett, Watford and surrounding North West London and Hertfordshire areas. What drives me is seeing anxious learners overcome their fears, discover a genuine enjoyment of Maths and English, and develop into resilient, independent learners who believe in their own abilities to succeed. For me, teaching is more than a job; it is a genuine passion and a calling.
                 <br />
         
               </motion.p>
@@ -352,7 +352,7 @@ export default function AboutPage() {
                     {card.title}
                   </h3>
                   {idx === 0 && (
-                    <p className="hidden md:block text-white/90 text-lg leading-relaxed mt-4">
+                    <p className="text-white/90 text-base md:text-lg leading-relaxed mt-4">
                       I believe passionately that every child, regardless of their learning profile, can succeed. Struggling doesn't mean lacking ability, it often means the teaching approach hasn't matched the pupil's learning style. I can normally identify the right approach to unlock a child's full potential.
                     </p>
                   )}
