@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   applicationName: "Rosalind's Tuition",
   manifest: '/manifest.webmanifest',
   title: {
-    default: "Rosalind Tutor | Private Tutor in Edgware, Barnet & Finchley",
+    default: "Maths and English Tutor in Edgware, Barnet & Finchley | Rosalind's Tuition",
     template: "%s | Rosalind's Tuition"
   },
-  description: "Rosalind Tutor provides one-to-one Maths and English tutoring in Edgware, Barnet, Finchley, Mill Hill, Hampstead, Harrow, Watford, Radlett and surrounding North West London and Hertfordshire areas. 30+ years of SEN, dyslexia, dyscalculia, EAL and exam tutoring experience.",
-  keywords: ["rosalind tutor", "rosalind tuition", "private tutor edgware", "private tutor barnet", "private tutor finchley", "maths tutor finchley", "english tutor finchley", "maths tutor near me", "english tutor near me", "maths tutor north west london", "english tutor edgware", "SEN tutor barnet", "dyslexia tutor north london", "dyscalculia tutor london", "11+ tutor edgware", "EAL tutor finchley", "home tutor hertfordshire", "private tutor watford", "private tutor radlett", "one-to-one tutoring", "Key Stage 1 tutor", "Key Stage 2 tutor", "phonics tutor"],
-  authors: [{ name: "Rosalind" }],
+  description: "Rosalind's Tuition: experienced Maths and English tutor offering one-to-one tuition in Edgware, Barnet, Finchley, Hampstead, Mill Hill, Stanmore, Borehamwood, Radlett, Watford and surrounding areas. 30+ years' experience, SEN specialist, 11+ and SATs preparation.",
+  keywords: ["rosalind's tuition", "maths and english tutor", "maths tutor edgware", "english tutor edgware", "maths tutor barnet", "english tutor barnet", "maths tutor mill hill", "english tutor hampstead", "maths tutor stanmore", "english tutor borehamwood", "private tutor edgware", "private tutor barnet", "private tutor finchley", "maths tutor finchley", "english tutor finchley", "maths tutor near me", "english tutor near me", "maths tutor north west london", "english tutor edgware", "SEN tutor barnet", "dyslexia tutor north london", "dyscalculia tutor london", "11+ tutor edgware", "EAL tutor finchley", "home tutor hertfordshire", "private tutor watford", "private tutor radlett", "one-to-one tutoring", "Key Stage 1 tutor", "Key Stage 2 tutor", "phonics tutor"],
+  authors: [{ name: "Rosalind's Tuition" }],
   creator: "Rosalind's Tuition",
   category: 'education',
   formatDetection: {
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_GB',
     url: 'https://rosalindstuition.com',
-    title: "Rosalind Tutor | Private Tutor in Edgware, Barnet & Finchley",
-    description: "Experienced private tutor for Maths, English and SEN support across Edgware, Barnet, Finchley, Hertfordshire and surrounding North West London areas.",
+    title: "Maths and English Tutor in Edgware, Barnet & Finchley | Rosalind's Tuition",
+    description: "Experienced Maths and English tutor offering one-to-one tuition in Edgware, Barnet, Finchley, Hampstead, Mill Hill, Stanmore, Borehamwood, Radlett, Watford and surrounding areas.",
     siteName: "Rosalind's Tuition",
     images: [
       {
@@ -62,8 +62,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Rosalind Tutor | Private Tutor in Edgware, Barnet & Finchley",
-    description: "Private tutor for Maths, English and SEN support across North West London and Hertfordshire.",
+    title: "Maths and English Tutor in Edgware, Barnet & Finchley | Rosalind's Tuition",
+    description: "Maths and English tutor in Edgware, Barnet, Finchley, Hampstead, Mill Hill, Stanmore, Borehamwood, Radlett and Watford.",
     images: ['/twitter-image'],
   },
   robots: {

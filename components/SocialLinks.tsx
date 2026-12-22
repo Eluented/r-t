@@ -23,12 +23,19 @@ const InstagramIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
+const LinkedInIcon = ({ className }: { className?: string }) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className={className}>
+    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+  </svg>
+);
+
 const GoogleIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 24 24" aria-hidden="true" className={className}>
-    <path fill="#4285F4" d="M23.52 12.273c0-.851-.076-1.67-.218-2.455H12v4.642h6.458a5.52 5.52 0 01-2.394 3.622v3.01h3.878c2.269-2.09 3.578-5.166 3.578-8.819z" />
-    <path fill="#34A853" d="M12 24c3.24 0 5.956-1.075 7.942-2.908l-3.878-3.01c-1.075.72-2.45 1.145-4.064 1.145-3.125 0-5.77-2.11-6.715-4.946H1.276v3.11A11.996 11.996 0 0012 24z" />
-    <path fill="#FBBC05" d="M5.285 14.281A7.212 7.212 0 014.909 12c0-.792.136-1.561.376-2.281V6.609H1.276A11.996 11.996 0 000 12c0 1.936.464 3.769 1.276 5.391l4.009-3.11z" />
-    <path fill="#EA4335" d="M12 4.773c1.763 0 3.345.606 4.59 1.796l3.442-3.442C17.951 1.19 15.235 0 12 0A11.996 11.996 0 001.276 6.609l4.009 3.11C6.23 6.883 8.875 4.773 12 4.773z" />
+    {/* Monochrome (currentColor) at rest, brand colours on hover — matches the other icons */}
+    <path className="fill-current transition-colors duration-200 group-hover:fill-[#4285F4]" d="M23.52 12.273c0-.851-.076-1.67-.218-2.455H12v4.642h6.458a5.52 5.52 0 01-2.394 3.622v3.01h3.878c2.269-2.09 3.578-5.166 3.578-8.819z" />
+    <path className="fill-current transition-colors duration-200 group-hover:fill-[#34A853]"d="M12 24c3.24 0 5.956-1.075 7.942-2.908l-3.878-3.01c-1.075.72-2.45 1.145-4.064 1.145-3.125 0-5.77-2.11-6.715-4.946H1.276v3.11A11.996 11.996 0 0012 24z" />
+    <path className="fill-current transition-colors duration-200 group-hover:fill-[#FBBC05]"d="M5.285 14.281A7.212 7.212 0 014.909 12c0-.792.136-1.561.376-2.281V6.609H1.276A11.996 11.996 0 000 12c0 1.936.464 3.769 1.276 5.391l4.009-3.11z" />
+    <path className="fill-current transition-colors duration-200 group-hover:fill-[#EA4335]"d="M12 4.773c1.763 0 3.345.606 4.59 1.796l3.442-3.442C17.951 1.19 15.235 0 12 0A11.996 11.996 0 001.276 6.609l4.009 3.11C6.23 6.883 8.875 4.773 12 4.773z" />
   </svg>
 );
 
@@ -46,9 +53,15 @@ const socials: SocialLink[] = [
     Icon: InstagramIcon,
   },
   {
+    label: 'Connect with Rosalind Reindorp on LinkedIn',
+    href: 'https://www.linkedin.com/in/rosalind-reindorp-49a3a971/',
+    hoverClass: 'hover:text-[#0A66C2] hover:border-[#0A66C2]/50 hover:bg-[#0A66C2]/10',
+    Icon: LinkedInIcon,
+  },
+  {
     label: "See Rosalind's Tuition on Google",
     href: 'https://share.google/0GOxgybQ0mIFL9dUt',
-    hoverClass: 'hover:border-gray-300 hover:bg-white',
+    hoverClass: 'hover:text-[#4285F4] hover:border-[#4285F4]/50 hover:bg-[#4285F4]/10',
     Icon: GoogleIcon,
   },
 ];
@@ -69,7 +82,7 @@ export default function SocialLinks({ tone = 'dark', size = 'md', className = ''
   const iconSize = size === 'sm' ? 'h-5 w-5' : 'h-[22px] w-[22px]';
 
   return (
-    <ul className={`flex items-center gap-3 ${className}`}>
+    <ul className={`flex flex-wrap items-center gap-3 ${className}`}>
       {socials.map(({ label, href, hoverClass, Icon }) => (
         <li key={href}>
           <a

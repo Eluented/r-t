@@ -10,6 +10,7 @@ export default function StructuredData({ type = 'home' }: StructuredDataProps) {
   const baseUrl = 'https://rosalindstuition.com';
   const serviceAreaNames = [
     'Edgware',
+    'Barnet',
     'Burnt Oak',
     'Finchley',
     'Fortis Green',
@@ -63,7 +64,7 @@ export default function StructuredData({ type = 'home' }: StructuredDataProps) {
     '@context': 'https://schema.org',
     '@type': 'EducationalOrganization',
     name: "Rosalind's Tuition",
-    alternateName: ['Rosalind Tutor', 'Rosalind Tutoring'],
+    alternateName: ['Rosalinds Tuition', 'Rosalind’s Tuition'],
     description: '30+ years of experience in Maths & English tutoring. Specialist support for SEN, dyslexia, dyscalculia, and EAL learners.',
     url: baseUrl,
     logo: `${baseUrl}/logo.png`,
@@ -112,9 +113,9 @@ export default function StructuredData({ type = 'home' }: StructuredDataProps) {
     '@type': 'LocalBusiness',
     '@id': `${baseUrl}/#localbusiness`,
     name: "Rosalind's Tuition",
-    alternateName: ['Rosalind Tutor', 'Rosalind Tutoring'],
+    alternateName: ['Rosalinds Tuition', 'Rosalind’s Tuition'],
     image: `${baseUrl}/rosalind_portrait1.webp`,
-    description: 'Professional one-to-one Maths and English tutoring in North West London with 30+ years of experience.',
+    description: 'Maths and English tutor offering one-to-one tuition in Edgware, Barnet, Finchley, Hampstead, Mill Hill, Stanmore, Borehamwood, Radlett, Watford and surrounding areas, with 30+ years of experience.',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Edgware',
@@ -189,6 +190,11 @@ export default function StructuredData({ type = 'home' }: StructuredDataProps) {
     worksFor: {
       '@id': `${baseUrl}/#localbusiness`,
     },
+    sameAs: [
+      'https://www.linkedin.com/in/rosalind-reindorp-49a3a971/',
+      'https://www.facebook.com/people/Rosalinds-Tuition/61562163959929/',
+      'https://www.instagram.com/rosalindstuition/',
+    ],
   };
 
   const pageNames: Record<NonNullable<StructuredDataProps['type']>, string> = {

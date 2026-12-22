@@ -7,6 +7,7 @@ import { useState, useEffect } from 'react';
 import Testimonials from '@/components/Testimonials';
 import TestimonialsCarousel from '@/components/TestimonialsCarousel';
 import StructuredData from '@/components/StructuredData';
+import SocialLinks from '@/components/SocialLinks';
 
 export default function Home() {
   const featureVariants = {
@@ -104,18 +105,23 @@ export default function Home() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.8 }}
               >
-                Hello, I’m Rosalind, a private tutor in Edgware. I offer personalised one-to-one tutoring across Edgware, Barnet, Finchley, Mill Hill, Hampstead, Watford, Radlett and surrounding North West London and Hertfordshire areas. Teaching Maths, English, Primary Science, History, Geography, and Cookery for KS1–KS3. With 30+ years of experience, I help children build confidence, close learning gaps, and prepare for entrance exams.
+                I am a Maths and English tutor based in Edgware, North West London, with over 30 years of teaching experience covering KS1, KS2 and KS3. I teach pupils of all abilities, providing bespoke one-to-one tuition tailored to each child’s individual needs, abilities and learning style. I create engaging, personalised lessons designed to build confidence, strengthen core skills and bridge gaps in learning. I specialise in supporting neurodiverse learners, including children with dyslexia, autism and other additional learning needs, and prepare pupils for KS2 SATs, 4+, 7+ and 11+ entrance examinations.
               </motion.p>
 
               {/* Desktop Text */}
-              <motion.p
-                className="hidden md:block text-lg xl:text-xl text-gray-700 mb-4 leading-relaxed font-light"
+              <motion.div
+                className="hidden md:block text-lg xl:text-xl text-gray-700 mb-4 leading-relaxed font-light space-y-4"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.8 }}
               >
-                Hello, I’m Rosalind, a private tutor with over 30 years of teaching experience. I teach all abilities and provide personalised one-to-one tutoring across Edgware, Barnet, Finchley, Mill Hill, Hampstead, Stanmore, Watford, Radlett and surrounding North West London and Hertfordshire areas, teaching Maths, English, Primary Science, History, Geography, and Cookery for KS1–KS3, aligned with the National Curriculum. My lessons are tailored to each child’s learning style to build confidence, close gaps, strengthen core skills, and prepare for entrance exams. I’m proud that pupils I have supported secured places at leading independent schools, including Haberdashers’ Boys’, University College School, Channing, and Queenswood.
-              </motion.p>
+                <p>
+                  I am a Maths and English tutor based in Edgware, with over 30 years of teaching experience covering KS1, KS2 and KS3. My bespoke lessons build confidence, strengthen core skills and close learning gaps. I teach pupils of all abilities, providing personalised one-to-one tutoring in their homes across Edgware, Barnet, Finchley, Hampstead, Mill Hill, Stanmore, Borehamwood, Radlett, Watford and surrounding areas, or online. This includes supporting neurodiverse learners with dyslexia, autism and other additional learning needs, as well as pupils experiencing anxiety.
+                </p>
+                <p>
+                  I also prepare pupils for KS2 SATs, 4+, 7+ and 11+ entrance exams. I am delighted that pupils I have supported have gone on to secure places at prestigious independent schools, including Haberdashers’ Boys’, University College School, Channing and Queenswood.
+                </p>
+              </motion.div>
 
               {/* Trust Indicators */}
               <motion.div
@@ -175,10 +181,12 @@ export default function Home() {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.4, duration: 0.8 }}
-              whileHover={{ y: -10 }}
-              className="relative"
+              className="relative flex flex-col gap-5 w-full max-w-2xl mx-auto lg:max-w-none lg:h-full"
             >
-              <div className="relative overflow-hidden rounded-3xl shadow-2xl h-96 sm:h-[480px] md:h-[560px] lg:h-full lg:min-h-[520px] max-w-2xl mx-auto lg:max-w-none">
+              <motion.div
+                whileHover={{ y: -10 }}
+                className="relative overflow-hidden rounded-3xl shadow-2xl h-96 sm:h-[480px] md:h-[560px] lg:h-auto lg:flex-1 lg:min-h-[520px]"
+              >
                 {/* Image */}
                 <Image
                   src="/rosalind_portrait1.webp"
@@ -206,7 +214,21 @@ export default function Home() {
                     <span className="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-semibold">Exam Prep</span>
                   </div>
                 </motion.div>
-              </div>
+              </motion.div>
+
+              {/* Social links beneath portrait */}
+              <motion.div
+                className="flex flex-col items-center gap-3 rounded-2xl border border-white/80 bg-white/70 px-5 py-4 shadow-sm backdrop-blur sm:flex-row sm:justify-between sm:gap-4 sm:px-6"
+                initial={{ opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 1, duration: 0.6 }}
+              >
+                <div className="text-center sm:text-left">
+                  <p className="text-sm font-semibold text-gray-900">Connect with Rosalind</p>
+                  <p className="text-xs text-gray-500">Tips, updates and parent reviews</p>
+                </div>
+                <SocialLinks tone="light" size="sm" className="justify-center" />
+              </motion.div>
             </motion.div>
           </div>
 
